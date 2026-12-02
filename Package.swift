@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "SygicMaps",
-            url: "https://public.repo.sygic.com/repository/maven-sygic-coretech-private/com/sygic/sdk/maps-ios/45.2.0-dev.645/maps-ios-45.2.0-dev.645.zip",
-            checksum: "1bb4a5a3d39f45f3a681becae2654f113eaedf81d4d4445ea13c25bbca24e37e"
+            url: "https://public.repo.sygic.com/repository/maven-sygic-coretech-private/com/sygic/sdk/maps-ios/45.2.0-dev.651/maps-ios-45.2.0-dev.651.zip",
+            checksum: "d98b2fdfdc22aaba2b2163f22321d4eb405885b81d86805c0d1692b712111dfe"
         )
     ]
 )
